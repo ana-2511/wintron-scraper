@@ -30,7 +30,7 @@ jobs:
           WINTRON_PASSWORD: ${{ secrets.WINTRON_PASSWORD }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL || 'andrew.b@virventures.com' }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL || 'bhushan@virventures.com' }}
           OUTPUT_DIR: output
           HEADLESS: 'true'
           SCRAPE_TIMEZONE: 'Asia/Calcutta'
