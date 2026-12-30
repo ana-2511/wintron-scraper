@@ -6,7 +6,7 @@ const ROOT = path.resolve(__dirname, "..");
 loadEnv(path.join(ROOT, ".env"));
 
 async function sendScrapedReport(filePath, metadata = {}) {
-  const recipient = process.env.RECIPIENT_EMAIL || "andrew.b@virventures.com";
+  const recipient = process.env.RECIPIENT_EMAIL || "bhushan@virventures.com";
   const senderUser = (process.env.GMAIL_USER || "").trim();
   const senderPass = (process.env.GMAIL_APP_PASSWORD || "").replace(/\s+/g, "");
 
